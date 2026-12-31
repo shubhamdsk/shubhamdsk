@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="590" viewBox="0 0 720 590" role="img" aria-labelledby="contrib-title contrib-desc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace">
 <title id="contrib-title">shubhamdsk circular GitHub contribution graph</title>
-<desc id="contrib-desc">1,248 contributions in the last year. Current streak: 5 days. Longest streak: 14 days. Peak day: 2026-10-18 with 71 commits.</desc>
+<desc id="contrib-desc">1,249 contributions in the last year. Current streak: 5 days. Longest streak: 14 days. Peak day: 2026-10-18 with 71 commits.</desc>
 <defs>
 <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#111722"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
 <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#39d353" stop-opacity="0.10"/><stop offset="70%" stop-color="#39d353" stop-opacity="0.02"/><stop offset="100%" stop-color="#39d353" stop-opacity="0"/></radialGradient>
@@ -16,7 +16,7 @@
 <circle cx="360.0" cy="296.0" r="104.0" fill="none" stroke="#30363d" stroke-width="1" opacity="0.65"/>
 <circle cx="360.0" cy="296.0" r="244.5" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="3 5" opacity="0.65"/>
 <line x1="374.2" y1="55.9" x2="374.6" y2="49.9" stroke="#8b949e" stroke-width="1" opacity="0.55"/>
-<text x="375.4" y="40.0" fill="#8b949e" font-size="10.5" text-anchor="middle">Dec</text>
+<text x="375.4" y="40.0" fill="#8b949e" font-size="10.5" text-anchor="middle">Jan</text>
 <line x1="505.9" y1="104.8" x2="509.6" y2="100.1" stroke="#8b949e" stroke-width="1" opacity="0.55"/>
 <text x="518.1" y="92.9" fill="#8b949e" font-size="10.5" text-anchor="middle">Feb</text>
 <line x1="577.1" y1="192.6" x2="582.5" y2="190.0" stroke="#8b949e" stroke-width="1" opacity="0.55"/>
@@ -39,10 +39,6 @@
 <text x="139.7" y="160.9" fill="#8b949e" font-size="10.5" text-anchor="middle">Nov</text>
 <line x1="263.0" y1="75.9" x2="260.6" y2="70.4" stroke="#8b949e" stroke-width="1" opacity="0.55"/>
 <text x="255.0" y="61.6" fill="#8b949e" font-size="10.5" text-anchor="middle">Dec</text>
-<path d="M 360.83 169.50 A 126.50 126.50 0 0 1 374.14 170.29 L 372.52 184.70 A 112.00 112.00 0 0 0 360.73 184.00 Z" fill="#161b22"><title>2025-12-28: 0 contributions</title></path>
-<path d="M 360.94 152.00 A 144.00 144.00 0 0 1 376.10 152.90 L 374.47 167.31 A 129.50 129.50 0 0 0 360.85 166.50 Z" fill="#161b22"><title>2025-12-29: 0 contributions</title></path>
-<path d="M 361.06 134.50 A 161.50 161.50 0 0 1 378.05 135.51 L 376.43 149.92 A 147.00 147.00 0 0 0 360.96 149.00 Z" fill="#161b22"><title>2025-12-30: 0 contributions</title></path>
-<path d="M 361.17 117.00 A 179.00 179.00 0 0 1 380.01 118.12 L 378.39 132.53 A 164.50 164.50 0 0 0 361.08 131.50 Z" fill="#161b22"><title>2025-12-31: 0 contributions</title></path>
 <path d="M 361.29 99.50 A 196.50 196.50 0 0 1 381.96 100.73 L 380.34 115.14 A 182.00 182.00 0 0 0 361.19 114.00 Z" fill="#161b22"><title>2026-01-01: 0 contributions</title></path>
 <path d="M 361.40 82.00 A 214.00 214.00 0 0 1 383.92 83.34 L 382.30 97.75 A 199.50 199.50 0 0 0 361.31 96.50 Z" fill="#161b22"><title>2026-01-02: 0 contributions</title></path>
 <path d="M 361.52 64.50 A 231.50 231.50 0 0 1 385.88 65.95 L 384.25 80.36 A 217.00 217.00 0 0 0 361.42 79.00 Z" fill="#161b22"><title>2026-01-03: 0 contributions</title></path>
@@ -407,8 +403,8 @@
 <path d="M 343.90 152.90 A 144.00 144.00 0 0 1 359.06 152.00 L 359.15 166.50 A 129.50 129.50 0 0 0 345.53 167.31 Z" fill="#0e4429"><title>2026-12-28: 16 contributions</title></path>
 <path d="M 341.95 135.51 A 161.50 161.50 0 0 1 358.94 134.50 L 359.04 149.00 A 147.00 147.00 0 0 0 343.57 149.92 Z" fill="#26a641"><title>2026-12-29: 39 contributions</title></path>
 <path d="M 339.99 118.12 A 179.00 179.00 0 0 1 358.83 117.00 L 358.92 131.50 A 164.50 164.50 0 0 0 341.61 132.53 Z" fill="#006d32"><title>2026-12-30: 27 contributions</title></path>
-<path d="M 338.04 100.73 A 196.50 196.50 0 0 1 358.71 99.50 L 358.81 114.00 A 182.00 182.00 0 0 0 339.66 115.14 Z" fill="#0e4429"><title>2026-12-31: 10 contributions</title></path>
-<text x="360.0" y="284.0" fill="#e6edf3" font-size="34" font-weight="700" text-anchor="middle">1,248</text>
+<path d="M 338.04 100.73 A 196.50 196.50 0 0 1 358.71 99.50 L 358.81 114.00 A 182.00 182.00 0 0 0 339.66 115.14 Z" fill="#0e4429"><title>2026-12-31: 11 contributions</title></path>
+<text x="360.0" y="284.0" fill="#e6edf3" font-size="34" font-weight="700" text-anchor="middle">1,249</text>
 <text x="360.0" y="306.0" fill="#8b949e" font-size="11.5" text-anchor="middle">contributions &#183; last year</text>
 <text x="360.0" y="326.0" fill="#39d353" font-size="11" text-anchor="middle">streak 5d &#183; best 14d</text>
 <text x="24" y="570" fill="#8b949e" font-size="11">peak: <tspan fill="#e6edf3">2026-10-18</tspan> (71 commits)</text>

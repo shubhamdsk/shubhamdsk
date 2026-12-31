@@ -72,12 +72,6 @@ See my work, experience and resume at **[shubham-portfolio.nexoralab.workers.dev
   </picture>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamdsk/shubhamdsk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shubhamdsk/shubhamdsk/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/shubhamdsk/shubhamdsk/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" width="100%" />
-</picture>
-
 <div align="center">
 
 **Have a product in mind?** [View my portfolio](https://shubham-portfolio.nexoralab.workers.dev/) · [Start a project](https://software-studio.nexoralab.workers.dev/) · [Connect on LinkedIn](https://www.linkedin.com/in/shubham-deshmukh1720)

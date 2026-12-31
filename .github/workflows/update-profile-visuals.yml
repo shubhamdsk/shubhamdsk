@@ -1,0 +1,55 @@
+name: Update Profile Visuals
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/generate_tech_orbit.py"
+      - "scripts/tech_icons.json"
+      - "scripts/generate_contributions.py"
+      - ".github/workflows/update-profile-visuals.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-visuals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Tech Orbit SVGs (dark & light)
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: |
+          python scripts/generate_tech_orbit.py --theme dark --output assets/tech-orbit.svg
+          python scripts/generate_tech_orbit.py --theme light --output assets/tech-orbit-light.svg
+
+      - name: Regenerate Circular Contributions SVGs (dark & light)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: |
+          python scripts/generate_contributions.py --theme dark --output assets/circular-contributions.svg
+          python scripts/generate_contributions.py --theme light --output assets/circular-contributions-light.svg
+
+      - name: Commit and push changed visuals
+        run: |
+          if git diff --quiet -- assets/tech-orbit.svg assets/tech-orbit-light.svg assets/circular-contributions.svg assets/circular-contributions-light.svg; then
+            echo "No visual changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/tech-orbit.svg assets/tech-orbit-light.svg assets/circular-contributions.svg assets/circular-contributions-light.svg
+          git commit -m "chore: refresh profile visuals [skip ci]"
+          git push

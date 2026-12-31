@@ -24,6 +24,7 @@ See my work, experience and resume at **[shubham-portfolio.nexoralab.workers.dev
 ## Selected work
 
 <p align="center">
+  <a href="https://github.com/shubhamdsk/paisa365-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-paisa365-light.svg" /><img src="assets/card-paisa365.svg" width="49%" alt="Paisa365: 365-day ₹1–₹365 savings challenge with smart pacing and offline sync" /></picture></a>
   <a href="https://bhagavad-gita.nexoralab.workers.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-bhagavad-gita-light.svg" /><img src="assets/card-bhagavad-gita.svg" width="49%" alt="Bhagavad Gita: Multilingual digital scripture and audio platform across 18 chapters" /></picture></a>
   <a href="https://job-portal-web.nexoralab.workers.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-job-discovery-light.svg" /><img src="assets/card-job-discovery.svg" width="49%" alt="Job Discovery: Unified job search aggregating multiple sources in one feed" /></picture></a>
   <a href="https://saikrupa-attendance-system.nexoralab.workers.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-attendance-light.svg" /><img src="assets/card-attendance.svg" width="49%" alt="Saikrupa Attendance: Staff check-ins, leave approvals and shift reports for retail" /></picture></a>
@@ -36,7 +37,7 @@ See my work, experience and resume at **[shubham-portfolio.nexoralab.workers.dev
   <a href="https://github.com/shubhamdsk/SQL-Automation-Next"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-sql-automation-light.svg" /><img src="assets/card-sql-automation.svg" width="49%" alt="SQL Automation Next: multi-database workspace with schema design and safe SQL execution" /></picture></a>
 </p>
 
-<sub>Live sites: [Portfolio](https://shubham-portfolio.nexoralab.workers.dev/) · [Nexora Studio](https://software-studio.nexoralab.workers.dev/) · [Bhagavad Gita](https://bhagavad-gita.nexoralab.workers.dev/) · [Job Discovery](https://job-portal-web.nexoralab.workers.dev/) · [Saikrupa Attendance](https://saikrupa-attendance-system.nexoralab.workers.dev/) · [Shree Balaji Paints](https://shree-balaji.shreebalajipaints.workers.dev/) · [Cricket Live](https://cricket-live-shubhamdsk1.vercel.app/) · [Hotel Sarvottam](https://shubhamdsk.github.io/Hotel-Sarvottam/) · [More repositories →](https://github.com/shubhamdsk?tab=repositories)</sub>
+<sub>Live sites: [Portfolio](https://shubham-portfolio.nexoralab.workers.dev/) · [Nexora Studio](https://software-studio.nexoralab.workers.dev/) · [Paisa365](https://paisa365.nexoralab.workers.dev/) · [Bhagavad Gita](https://bhagavad-gita.nexoralab.workers.dev/) · [Job Discovery](https://job-portal-web.nexoralab.workers.dev/) · [Saikrupa Attendance](https://saikrupa-attendance-system.nexoralab.workers.dev/) · [Shree Balaji Paints](https://shree-balaji.shreebalajipaints.workers.dev/) · [Cricket Live](https://cricket-live-shubhamdsk1.vercel.app/) · [Hotel Sarvottam](https://shubhamdsk.github.io/Hotel-Sarvottam/) · [More repositories →](https://github.com/shubhamdsk?tab=repositories)</sub>
 
 ## How I work
 
@@ -47,9 +48,29 @@ See my work, experience and resume at **[shubham-portfolio.nexoralab.workers.dev
 
 ## Toolkit
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg" /><img src="assets/toolkit.svg" width="100%" alt="Toolkit: Angular, React, Next.js, TypeScript, RxJS, Signals, Tailwind CSS, ASP.NET Core, C#, Node.js, PostgreSQL, SQL Server, Redis, Drizzle ORM, Cloudflare Workers, Vercel, Neon, Docker, GitHub Actions, Vitest, Playwright" /></picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-orbit-light.svg" />
+    <img
+      src="./assets/tech-orbit.svg"
+      alt="Tech Orbit: Angular, TypeScript, RxJS, Signals, React, Next.js, Tailwind CSS, ASP.NET Core, C#, Node.js, PostgreSQL, SQL Server, Redis, Drizzle ORM, Cloudflare Workers, Vercel, Neon, Docker, GitHub Actions, Vitest, Playwright"
+      width="720"
+    />
+  </picture>
+</div>
 
 ## Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/circular-contributions-light.svg" />
+    <img
+      src="./assets/circular-contributions.svg"
+      alt="Circular GitHub Contribution Graph"
+      width="720"
+    />
+  </picture>
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamdsk/shubhamdsk/output/github-contribution-grid-snake-dark.svg" />

@@ -40,7 +40,7 @@ I build web applications end to end at **Hare and Turtle AI Solutions**, contrib
 | **SQL Automation Next** | Connection management and audit history | React · TypeScript · ASP.NET Core · YARP · Docker | [Source](https://github.com/shubhamdsk/SQL-Automation-Next) |
 | **Cattle Feed Billing** | Includes sales reports for daily shop operations | Next.js · TypeScript · Neon PostgreSQL | [Showcase](https://github.com/shubhamdsk/cattle-feed-showcase) |
 | **Cricket Live** | Backend tests, Vitest, Playwright, Lighthouse CI, Dockerfile | React · TypeScript · Tailwind · ASP.NET Core · SSE | [Source](https://github.com/shubhamdsk/cricket-live) · [Live](https://cricket-live-shubhamdsk1.vercel.app/) |
-| **Nexora Studio** | — | Next.js · Drizzle · Neon · Workers | [Live](https://software-studio.nexoralab.workers.dev/) |
+| **Nexora Studio** | Case studies, enquiry tracking, and admin portal | Next.js · Drizzle · Neon · Workers | [Live](https://software-studio.nexoralab.workers.dev/) |
 | **Personal Portfolio** | Vitest and CI workflows | Angular 21 · TypeScript · RxJS · Signals · Tailwind | [Source](https://github.com/shubhamdsk/shubham-portfolio) · [Live](https://shubham-portfolio.nexoralab.workers.dev/) |
 
 <sub>Showcase repositories document product features and workflows; their application source code is private.</sub>

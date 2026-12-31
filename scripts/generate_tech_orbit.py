@@ -209,6 +209,16 @@ def load_icons(icon_file: Path) -> dict[str, str]:
     return {str(k): str(v) for k, v in raw.items()}
 
 
+# Higher-contrast accent overrides for light-mode readability on #f6f8fa.
+LIGHT_ACCENT_OVERRIDES: dict[str, str] = {
+    "#c5f74f": "#4d7c0f",  # Drizzle ORM
+    "#fcc72b": "#a16207",  # Vitest
+    "#61dafb": "#0284c7",  # React
+    "#38bdf8": "#0369a1",  # Tailwind CSS
+    "#39d353": "#15803d",  # Node.js / Neon
+}
+
+
 def render_svg(
     icons: dict[str, str],
     nodes: tuple[TechNode, ...] = TECHNOLOGIES,
@@ -332,7 +342,13 @@ def render_svg(
             safe_label = html.escape(item["label"], quote=True)
             safe_cat = html.escape(node.category, quote=True)
             orbit_name = html.escape(cfg["name"], quote=True)
-            accent = t["mono_icon"] if node.accent.lower() == "#e6edf3" else node.accent
+            raw_accent = node.accent.lower()
+            if raw_accent == "#e6edf3":
+                accent = t["mono_icon"]
+            elif theme == "light":
+                accent = LIGHT_ACCENT_OVERRIDES.get(raw_accent, node.accent)
+            else:
+                accent = node.accent
 
             # Double-rotation: outer ring rotates around (CX, CY), inner group counter-rotates around (0, 0)
             parts.append(

@@ -22,7 +22,6 @@
       <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.12"/>
     </pattern>
     <clipPath id="frame"><rect width="600" height="300" rx="22"/></clipPath>
-    <path id="orbit" d="M394 150 a96 34 0 1 0 192 0 a96 34 0 1 0 -192 0"/>
   </defs>
   <style>
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
@@ -32,12 +31,19 @@
     .pulse { animation: pulse 2s ease-in-out infinite; }
     .float { animation: float 6s ease-in-out infinite alternate; }
     .dash { stroke-dasharray: 5 7; animation: flow 1.6s linear infinite; }
+    .halo { transform-box: fill-box; transform-origin: center; animation: spin 10s linear infinite; }
+    .beam { animation: scan 3.4s ease-in-out infinite; }
+    .bar { transform-box: fill-box; transform-origin: left; animation: bar 2.8s ease-in-out infinite alternate; }
+    .bar2 { animation-delay: 0.4s; } .bar3 { animation-delay: 0.8s; }
     @keyframes fade { to { opacity: 1; } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
     @keyframes float { from { transform: translateY(0); } to { transform: translateY(-8px); } }
     @keyframes flow { to { stroke-dashoffset: -24; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes scan { 0%, 100% { transform: translateX(-20px); opacity: 0.1; } 50% { transform: translateX(130px); opacity: 0.35; } }
+    @keyframes bar { from { transform: scaleX(0.45); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) {
-      .fade, .pulse, .float, .dash { animation: none; opacity: 1; transform: none; }
+      .fade, .pulse, .float, .dash, .halo, .beam, .bar { animation: none; opacity: 1; transform: none; }
     }
   </style>
   <g clip-path="url(#frame)">
@@ -49,7 +55,7 @@
       <circle class="pulse" cx="42" cy="47" r="4.5" fill="#14b8a6"/>
       <text class="mono" x="54" y="52" font-size="12.5" letter-spacing="1.5" fill="#0f766e">PORTFOLIO &#183; LIVE</text>
     </g>
-    <text class="fade d1" x="34" y="100" font-size="31" font-weight="700" fill="#0f1b3d" letter-spacing="-0.6">My portfolio</text>
+    <text class="fade d1" x="34" y="100" font-size="31" font-weight="700" fill="#0f1b3d" letter-spacing="-0.6">Personal Portfolio</text>
     <text class="fade d2" x="36" y="136" font-size="16" fill="#475569">Angular 21 site with a 3D tech orbit,</text>
     <text class="fade d2" x="36" y="160" font-size="16" fill="#475569">light and dark themes and my resume.</text>
     <g class="fade d3">
@@ -59,13 +65,23 @@
     <rect x="275" y="240" width="61" height="26" rx="13" fill="#14b8a6" fill-opacity="0.1" stroke="#14b8a6" stroke-opacity="0.35"/><text class="mono" x="283" y="257.5" font-size="12.5" fill="#1e293b">Vitest</text>
     </g>
     <g class="fade d2">
-      <use href="#orbit" class="dash" fill="none" stroke="#9fc9c4" stroke-width="1.2"/>
-      <circle r="6" fill="#dd0031"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
-      <circle r="6" fill="#61dafb"><animateMotion dur="9s" begin="-2.25s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
-      <circle r="6" fill="#8b5cf6"><animateMotion dur="9s" begin="-4.5s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
-      <circle r="6" fill="#38bdf8"><animateMotion dur="9s" begin="-6.75s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
-      <rect x="456" y="116" width="68" height="68" rx="17" fill="url(#tile)" stroke="url(#brand)" stroke-width="2.5"/>
-      <text x="490" y="160" text-anchor="middle" font-size="28" font-weight="800" fill="url(#brand)">SD</text>
+      <g transform="translate(396 66)">
+        <rect width="172" height="168" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+        <circle cx="16" cy="16" r="3.5" fill="#ef4444" fill-opacity="0.85"/>
+        <circle cx="28" cy="16" r="3.5" fill="#f59e0b" fill-opacity="0.85"/>
+        <circle cx="40" cy="16" r="3.5" fill="#22c55e" fill-opacity="0.85"/>
+        <line x1="0" y1="30" x2="172" y2="30" stroke="#e2e8f0" stroke-width="1"/>
+        <circle class="halo" cx="86" cy="78" r="34" fill="none" stroke="url(#brand)" stroke-width="1.8" stroke-dasharray="18 10 4 10"/>
+        <rect x="62" y="54" width="48" height="48" rx="12" fill="url(#tile)" stroke="url(#brand)" stroke-width="2"/>
+        <text x="86" y="86" text-anchor="middle" font-size="20" font-weight="800" fill="url(#brand)">SD</text>
+        <rect x="18" y="124" width="136" height="5" rx="2.5" fill="#e2e8f0"/>
+        <rect class="bar" x="18" y="124" width="96" height="5" rx="2.5" fill="url(#brand)"/>
+        <rect x="18" y="137" width="136" height="4" rx="2" fill="#e2e8f0"/>
+        <rect class="bar bar2" x="18" y="137" width="76" height="4" rx="2" fill="#0284c7" fill-opacity="0.75"/>
+        <rect x="18" y="149" width="136" height="4" rx="2" fill="#e2e8f0"/>
+        <rect class="bar bar3" x="18" y="149" width="54" height="4" rx="2" fill="#7c3aed" fill-opacity="0.75"/>
+        <rect class="beam" x="18" y="34" width="24" height="126" fill="url(#brand)" opacity="0.1"/>
+      </g>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="599" height="299" rx="22" fill="none" stroke="#d5e7e5"/>

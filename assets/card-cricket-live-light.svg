@@ -54,7 +54,6 @@
     <g class="fade d3">
     <rect x="36" y="240" width="54" height="26" rx="13" fill="#ef4444" fill-opacity="0.1" stroke="#ef4444" stroke-opacity="0.35"/><text class="mono" x="44" y="257.5" font-size="12.5" fill="#1e293b">React</text>
     <rect x="98.0" y="240" width="107" height="26" rx="13" fill="#ef4444" fill-opacity="0.1" stroke="#ef4444" stroke-opacity="0.35"/><text class="mono" x="106.0" y="257.5" font-size="12.5" fill="#1e293b">ASP.NET Core</text>
-    <rect x="213.2" y="240" width="54" height="26" rx="13" fill="#ef4444" fill-opacity="0.1" stroke="#ef4444" stroke-opacity="0.35"/><text class="mono" x="221.2" y="257.5" font-size="12.5" fill="#1e293b">Redis</text>
     </g>
     <g class="fade d2">
     <g transform="translate(414 52)">
